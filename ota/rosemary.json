@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "datetime": 1794279981,
+    "files": [
+      {
+        "filename": "vortexine-mobile-0.4-rosemary.zip",
+        "os_patch_level": "2026-10-01",
+        "os_sdk_level": 36,
+        "ota_property_files": "payload_metadata.bin:4458:141605,payload.bin:4458:1402917822,payload_properties.txt:1402922338:156,apex_info.pb:2167:1310,care_map.pb:3524:887,metadata:69:725,metadata.pb:862:1257",
+        "sha256": "5ffa69897c42ac36b8f4b1ee6542702243910b06e90fea23ae45e7923e26e479",
+        "size": 1402925774,
+        "url": "https://github.com/MikePianoXD777/vortexine-mobile/releases/download/rosemary-v0.4/vortexine-mobile-0.4-rosemary.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "23.2"
+  }
+]
