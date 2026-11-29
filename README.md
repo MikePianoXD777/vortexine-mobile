@@ -4,6 +4,13 @@ ROM experimental basada en **LineageOS 23.2** (Android 16), con la interfaz de V
 
 > **No oficial.** No tiene relación con LineageOS ni con Xiaomi. Úsala bajo tu propio riesgo.
 
+> ## ⚠️ Antes de instalar: lee todos los pasos
+>
+> Instalar una ROM **borra tu teléfono** y necesita el bootloader desbloqueado. Si te saltas un paso, flasheas
+> una imagen que no es o usas otro modelo, el teléfono puede quedar sin arrancar. **Si nunca has instalado una
+> ROM, lee todos los pasos antes de empezar** y respalda lo que no quieras perder. Se ofrece **tal cual, sin
+> garantía**: la instalas bajo tu propia responsabilidad.
+
 ## Teléfonos
 
 | Teléfono | Código | Estado |
